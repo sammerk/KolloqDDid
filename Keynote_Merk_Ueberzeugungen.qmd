@@ -1,0 +1,137 @@
+---
+title: "Überzeugungen"
+subtitle: "und Professionalität von Lehrkräften"
+author: "Samuel Merk"
+semester: |
+  Kolloquium Literatur- und Mediendidaktik\
+  9. Dezember 2026
+format:
+  unitue-revealjs:
+      footer: "Samuel Merk · Folien unter https://bit.ly/merk123"
+      titel-qr: "https://bit.ly/merk123"
+      embed-resources: true
+      auto-stretch: false
+      controls: true
+      slide-number: c/t
+      fullscreen: true
+      pdfexport: true
+      css: css/custom.css
+bibliography: references.bib
+csl: apa.csl
+---
+
+## Leitfragen {.center}
+
+[{{< fa question-circle >}}]{.ut-rot} Was sind Überzeugungen?
+
+[{{< fa chalkboard-user >}}]{.ut-rot} Überzeugungen ⇄ Professionalität?
+
+[{{< fa person-digging >}}]{.ut-rot} Entwicklungsfelder der Überzeugungsforschung?
+
+
+## Was sind Überzeugungen [{{< fa question-circle >}}]{.ut-rot} {.center .smaller}
+Die meisten aktuellen Überblickswerke [@fives2012; @skott2015; @wilde2016] definieren Überzeugungen anhand von Merkmalsbündeln:
+
+::: {.incremental}
+* Überzeugungen sind individuelle Wahrheitspropositionen [@skott2015]
+* Überzeugungen sind kognitiv repräsentiert aber *»inextricably linked«* mit affektiven Komponenten [@gill2015]
+* Überzeugungen sind vergleichsweise zeit- und kontextinvariant [@gates2006]
+* Überzeugungen sind über eine Filter-, Rahmungs- und Steuerungsfunktion handlungsrelevant [@fives2012]
+:::
+
+. . .
+
+![](img/Filtering_Framing_Guiding.png){width=30%}
+
+::: {.notes}
+Wahrheitspropositionen:
+* «Am vorgerechneten Beispiel lernen die Schüler/innen am besten.»
+* Scientist can ultimately get to the truth
+Affekt:
+* “an embodied reaction of pleasure or displeasure signifying the goodness or badness of something” (Clore & Palmer, 2009, p. 21)
+* Affect Influences Beliefs: In one study, participants were induced into a happy or sad mood and then asked to watch videotapes of their past social interactions
+* Beliefs Influence Affect: Reaktion auf Lernstilmythos
+:::
+
+
+## Weitere Charakteristika {.smaller}
+::: {.incremental}
+* Überzeugungen stellen *latente* Konstrukte dar, da aus der Datenstruktur nur mit vglw. großer Unsicherheit auf die Merkmalsstruktur geschlossen werden kann [@borsboom2008]
+* Typische Erfassungen stellen reflektive Maße dar <br>
+<center>![](img/Formatives_Reflektives_MM.png){width=20%}</center>
+* Überzeugungen lassen sich wie folgt zu verwandten Konstrukten abgrenzen: <br>
+:::
+
+. . .
+
+:::{style="font-size: .6em;"}
+
+| Konstruktklasse         | Proposition bzgl. …                                         | Spektrum                                                          |
+|-------------------------|-------------------------------------------------------------|-------------------------------------------------------------------|
+| Beliefs/Überzeugungen   | … Wahrheit                                                  | Dichotom oder kontinuierlich von wahr bis falsch                  |
+| Attitudes/Einstellungen | … Bewertungen operationalisierbarer Entitäten               | Kontinuierlich bipolar von negativ über neutral bis positiv       |
+| Goals/Ziele             | … erreichbarer Zustände und erreichbarem Verhalten          | Kontinuierlich unipolar von nicht wünschenswert bis wünschenswert |
+| Values/Werte            | … abstrakter, transsituationaler, nicht erreichbarer Ideale | Ranking relativer Bedeutsamkeit                                   |
+
+: {tbl-colwidths="[15,28,40]"}
+:::
+
+
+# Überzeugungen ⇄ Professionalität? {{< fa chalkboard-user >}}
+
+## Im kompetenztheoretischen Ansatz {.center}
+:::: {.columns}
+
+::: {.column width='50%'}
+![](img/Baumert2006.png){}
+:::
+
+::: {.column width='50%'}
+![](img/Filtering_Framing_Guiding.png){}
+:::
+
+::::
+
+
+## Im berufsbiographischen Ansatz {.center}
+
+. . .
+
+![](img/blank.png){}
+
+
+## Im strukturtheoretischen Ansatz {.center}
+![](img/blank2.png){}
+
+# Entwicklungsfelder {{< fa person-digging >}}
+
+## Entwicklungsfelder [{{< fa person-digging >}}]{.ut-rot} {.center .smaller}
+::: {.incremental}
+* Konstrukte möglichst klar abgrenzen [@pajares1992]
+* Measurements validieren und wiederverwenden [@elson2023]
+* Causal Inference [@rohrer2018] stärken
+    * Experimentelle Designs [@rosenthal1968a; @schmidt2022a]
+    * Do-Calculus [@pearl2016]
+    * Post-Treatment Bias vermeiden [@montgomery2018]
+:::
+
+. . .
+
+:::: {.columns}
+
+::: {.column width='50%'}
+![](img/Confounding.png){}
+:::
+
+::: {.column width='50%'}
+<br><br>
+![](img/PosttreatmentBias.png){}
+:::
+
+::::
+
+
+## Literatur {.smaller .scrollable}
+
+::: {#refs}
+:::
