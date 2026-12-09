@@ -7,3 +7,6 @@
   font-size: .8em;
   color: #A51E37;
 }
+.reveal #title-slide .institute {
+  display: none;
+}

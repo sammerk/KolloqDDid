@@ -1,14 +1,14 @@
 ---
 title: "Überzeugungen"
-subtitle: "und Professionalität von Lehrkräften"
+subtitle: "und Professionalität"
 author: "Samuel Merk"
 semester: |
   Kolloquium Literatur- und Mediendidaktik\
   9. Dezember 2026
 format:
   unitue-revealjs:
-      footer: "Samuel Merk · Folien unter https://bit.ly/merk123"
-      titel-qr: "https://bit.ly/merk123"
+      footer: "Samuel Merk · Folien <a href='https://creativecommons.org/licenses/by/4.0/deed.de' target='_blank'><i class='fa-brands fa-creative-commons'></i><i class='fa-brands fa-creative-commons-by'></i></a> unter https://bab.si/xkth "
+      titel-qr: "https://bab.si/xkth"
       embed-resources: true
       auto-stretch: false
       controls: true
@@ -18,6 +18,7 @@ format:
       css: css/custom.css
 bibliography: references.bib
 csl: apa.csl
+lightbox: true
 ---
 
 ## Leitfragen {.center}
@@ -30,6 +31,19 @@ csl: apa.csl
 
 
 ## Was sind Überzeugungen [{{< fa question-circle >}}]{.ut-rot} {.center .smaller}
+::: {.notes}
+Wahrheitspropositionen:
+
+* «Am vorgerechneten Beispiel lernen die Schüler/innen am besten.»
+* Scientist can ultimately get to the truth
+
+Affekt:
+
+* “an embodied reaction of pleasure or displeasure signifying the goodness or badness of something” (Clore & Palmer, 2009, p. 21)
+* Affect Influences Beliefs: In one study, participants were induced into a happy or sad mood and then asked to watch videotapes of their past social interactions
+* Beliefs Influence Affect: Reaktion auf Lernstilmythos
+:::
+
 Die meisten aktuellen Überblickswerke [@fives2012; @skott2015; @wilde2016] definieren Überzeugungen anhand von Merkmalsbündeln:
 
 ::: {.incremental}
@@ -41,37 +55,29 @@ Die meisten aktuellen Überblickswerke [@fives2012; @skott2015; @wilde2016] defi
 
 . . .
 
-![](img/Filtering_Framing_Guiding.png){width=30%}
+![Funktionen von Überzeugungen](img/Filtering_Framing_Guiding.png){#fig-fgg width=30%}
 
-::: {.notes}
-Wahrheitspropositionen:
-* «Am vorgerechneten Beispiel lernen die Schüler/innen am besten.»
-* Scientist can ultimately get to the truth
-Affekt:
-* “an embodied reaction of pleasure or displeasure signifying the goodness or badness of something” (Clore & Palmer, 2009, p. 21)
-* Affect Influences Beliefs: In one study, participants were induced into a happy or sad mood and then asked to watch videotapes of their past social interactions
-* Beliefs Influence Affect: Reaktion auf Lernstilmythos
-:::
+
 
 
 ## Weitere Charakteristika {.smaller}
 ::: {.incremental}
 * Überzeugungen stellen *latente* Konstrukte dar, da aus der Datenstruktur nur mit vglw. großer Unsicherheit auf die Merkmalsstruktur geschlossen werden kann [@borsboom2008]
 * Typische Erfassungen stellen reflektive Maße dar <br>
-<center>![](img/Formatives_Reflektives_MM.png){width=20%}</center>
+<center>![Reflektives (links) und formatives (rechts) Messmodell](img/Formatives_Reflektives_MM.png){#fig-mm width=35%}</center>
 * Überzeugungen lassen sich wie folgt zu verwandten Konstrukten abgrenzen: <br>
 :::
 
 . . .
 
-:::{style="font-size: .6em;"}
+:::{style="font-size: .45em;"}
 
 | Konstruktklasse         | Proposition bzgl. …                                         | Spektrum                                                          |
 |-------------------------|-------------------------------------------------------------|-------------------------------------------------------------------|
 | Beliefs/Überzeugungen   | … Wahrheit                                                  | Dichotom oder kontinuierlich von wahr bis falsch                  |
 | Attitudes/Einstellungen | … Bewertungen operationalisierbarer Entitäten               | Kontinuierlich bipolar von negativ über neutral bis positiv       |
 | Goals/Ziele             | … erreichbarer Zustände und erreichbarem Verhalten          | Kontinuierlich unipolar von nicht wünschenswert bis wünschenswert |
-| Values/Werte            | … abstrakter, transsituationaler, nicht erreichbarer Ideale | Ranking relativer Bedeutsamkeit                                   |
+| Values/Werte            | … abstrakte, transsituationale, nicht erreichbare Ideale | Ranking relativer Bedeutsamkeit                                   |
 
 : {tbl-colwidths="[15,28,40]"}
 :::
@@ -79,15 +85,15 @@ Affekt:
 
 # Überzeugungen ⇄ Professionalität? {{< fa chalkboard-user >}}
 
-## Im kompetenztheoretischen Ansatz {.center}
+## Im kompetenztheoretischen Ansatz {.center .smaller}
 :::: {.columns}
 
 ::: {.column width='50%'}
-![](img/Baumert2006.png){}
+![Überzeugungen im Modell der Handlungskompetenz von Lehrkräften](img/Baumert2006.png){#fig-baumert}
 :::
 
 ::: {.column width='50%'}
-![](img/Filtering_Framing_Guiding.png){}
+![Filtering, Framing und Guiding als Wirkprozess von Überzeugungen auf die Unterrichtspraxis](img/Filtering_Framing_Guiding.png){#fig-fgg2}
 :::
 
 ::::
@@ -117,21 +123,12 @@ Affekt:
 
 . . .
 
-:::: {.columns}
+![Post-Treatment-Bias: *Die Kontrolle* einer nachgelagerten Variable (Kognitive Aktivierung) induziert einen Phantomeffekt](img/PosttreatmentBias_Modelle.png){#fig-posttreatment width=75% lightbox=true}
 
-::: {.column width='50%'}
-![](img/Confounding.png){}
+::: {.footer}
 :::
-
-::: {.column width='50%'}
-<br><br>
-![](img/PosttreatmentBias.png){}
-:::
-
-::::
-
 
 ## Literatur {.smaller .scrollable}
 
-::: {#refs}
+::: {.footer}
 :::
